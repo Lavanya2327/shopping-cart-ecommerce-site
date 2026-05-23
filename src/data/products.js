@@ -1,0 +1,78 @@
+import coatImg from '../assets/images/product_coat.png';
+
+const products = [
+  {
+    id: 1,
+    name: 'Top Coat Arnon',
+    price: 1320,
+    image: coatImg,
+    sizes: ['S', 'M', 'L', 'XL'],
+    colors: ['Black', 'Navy', 'Charcoal'],
+    category: 'women',
+  },
+  {
+    id: 2,
+    name: 'Dress Bastet',
+    price: 910,
+    image: 'https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=500&fit=crop',
+    sizes: ['XS', 'S', 'M', 'L'],
+    colors: ['Black', 'Burgundy'],
+    category: 'women',
+  },
+  {
+    id: 3,
+    name: 'Robe Nirti',
+    price: 1530,
+    image: 'https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=400&h=500&fit=crop',
+    sizes: ['S', 'M', 'L'],
+    colors: ['Black', 'Ivory'],
+    category: 'women',
+  },
+  {
+    id: 4,
+    name: 'Blazer Kara',
+    price: 890,
+    image: 'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=500&fit=crop',
+    sizes: ['S', 'M', 'L', 'XL'],
+    colors: ['Black', 'Gray'],
+    category: 'men',
+  },
+  {
+    id: 5,
+    name: 'Sweater Elysian',
+    price: 650,
+    image: 'https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=400&h=500&fit=crop',
+    sizes: ['S', 'M', 'L', 'XL'],
+    colors: ['Black', 'Cream', 'Olive'],
+    category: 'women',
+  },
+  {
+    id: 6,
+    name: 'Trousers Vesper',
+    price: 480,
+    image: 'https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=500&fit=crop',
+    sizes: ['S', 'M', 'L', 'XL'],
+    colors: ['Black', 'Khaki'],
+    category: 'men',
+  },
+  {
+    id: 7,
+    name: 'Leather Bag Onyx',
+    price: 1150,
+    image: 'https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=400&h=500&fit=crop',
+    sizes: ['One Size'],
+    colors: ['Black', 'Brown'],
+    category: 'women',
+  },
+  {
+    id: 8,
+    name: 'Silk Scarf Noire',
+    price: 320,
+    image: 'https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=400&h=500&fit=crop',
+    sizes: ['One Size'],
+    colors: ['Black', 'Midnight Blue'],
+    category: 'women',
+  },
+];
+
+export default products;

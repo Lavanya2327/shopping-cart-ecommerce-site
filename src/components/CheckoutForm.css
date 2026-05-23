@@ -1,0 +1,326 @@
+.checkout-form {
+  animation: fadeIn 0.4s ease forwards;
+}
+
+.checkout-title {
+  font-family: var(--font-heading);
+  font-size: 3rem;
+  font-weight: 400;
+  font-style: italic;
+  letter-spacing: 2px;
+  margin-bottom: var(--space-2xl);
+  color: var(--color-black);
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: var(--space-lg);
+  padding-bottom: var(--space-sm);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.section-title {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: 400;
+  color: var(--color-black);
+  margin-bottom: var(--space-lg);
+}
+
+.section-link {
+  font-size: 0.8rem;
+  color: var(--color-text-light);
+}
+
+.login-link {
+  text-decoration: underline;
+  color: var(--color-black);
+  font-weight: 500;
+}
+
+.login-link:hover {
+  opacity: 0.7;
+}
+
+.subsection-title {
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-bottom: var(--space-md);
+  color: var(--color-text);
+}
+
+.form-section {
+  margin-bottom: var(--space-xl);
+  padding-bottom: var(--space-xl);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.form-group label {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  letter-spacing: 0.3px;
+}
+
+.form-group input {
+  padding: 12px 14px;
+  border: 1px solid var(--color-border);
+  background: var(--color-white);
+  font-size: 0.85rem;
+  color: var(--color-text);
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+  outline: none;
+}
+
+.form-group input::placeholder {
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+}
+
+.form-group input:focus {
+  border-color: var(--color-black);
+  box-shadow: 0 0 0 1px var(--color-black);
+}
+
+.form-group input.input-error {
+  border-color: var(--color-error);
+  background: var(--color-error-bg);
+}
+
+.error-msg {
+  font-size: 0.72rem;
+  color: var(--color-error);
+  animation: fadeIn 0.3s ease;
+  display: block;
+  margin-top: 2px;
+}
+
+.checkbox-error {
+  margin-left: var(--space-sm);
+}
+
+/* Checkbox */
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: 0.8rem;
+  color: var(--color-text-light);
+  cursor: pointer;
+  margin-bottom: var(--space-md);
+  user-select: none;
+}
+
+.checkbox-label input[type="checkbox"] {
+  display: none;
+}
+
+.checkmark {
+  width: 18px;
+  height: 18px;
+  border: 1.5px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all var(--transition-fast);
+}
+
+.checkbox-label input[type="checkbox"]:checked + .checkmark {
+  background: var(--color-black);
+  border-color: var(--color-black);
+}
+
+.checkbox-label input[type="checkbox"]:checked + .checkmark::after {
+  content: '✓';
+  color: var(--color-white);
+  font-size: 0.65rem;
+  font-weight: 700;
+}
+
+/* Radio cards */
+.radio-card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-md);
+  padding: var(--space-md) var(--space-lg);
+  border: 1px solid var(--color-border);
+  cursor: pointer;
+  margin-bottom: var(--space-sm);
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+  user-select: none;
+}
+
+.radio-card:hover {
+  border-color: var(--color-text-light);
+}
+
+.radio-card.active {
+  border-color: var(--color-black);
+}
+
+.radio-card input[type="radio"] {
+  display: none;
+}
+
+.radio-dot {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 1.5px solid var(--color-border);
+  flex-shrink: 0;
+  position: relative;
+  transition: border-color var(--transition-fast);
+}
+
+.radio-card.active .radio-dot {
+  border-color: var(--color-black);
+}
+
+.radio-card.active .radio-dot::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--color-black);
+}
+
+.radio-content {
+  flex: 1;
+}
+
+.radio-content strong {
+  font-size: 0.85rem;
+  display: block;
+  margin-bottom: 2px;
+}
+
+.radio-content small {
+  font-size: 0.72rem;
+  color: var(--color-text-muted);
+}
+
+.radio-price {
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* Payment icons */
+.payment-icons {
+  display: flex;
+  gap: var(--space-sm);
+}
+
+.pay-icon {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 3px 8px;
+  border: 1px solid var(--color-border);
+  border-radius: 2px;
+}
+
+.pay-icon.visa { color: #1a1f71; }
+.pay-icon.mc { color: #eb001b; }
+.pay-icon.paypal { color: #003087; }
+.pay-icon.apple { color: var(--color-black); }
+
+/* Submit button */
+.submit-btn {
+  width: 100%;
+  padding: 18px;
+  background: var(--color-black);
+  color: var(--color-white);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 3px;
+  border: 2px solid var(--color-black);
+  cursor: pointer;
+  transition: all var(--transition-base);
+  margin-top: var(--space-lg);
+}
+
+.submit-btn:hover {
+  background: var(--color-white);
+  color: var(--color-black);
+}
+
+.submit-btn:active {
+  transform: scale(0.98);
+}
+
+/* Form error banner */
+.form-error-banner {
+  background: var(--color-error-bg);
+  color: var(--color-error);
+  padding: var(--space-md);
+  font-size: 0.85rem;
+  border-left: 3px solid var(--color-error);
+  margin-bottom: var(--space-md);
+  animation: shake 0.4s ease;
+}
+
+/* Success */
+.checkout-success {
+  text-align: center;
+  padding: var(--space-4xl) var(--space-xl);
+}
+
+.success-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: var(--color-success-bg);
+  color: var(--color-success);
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto var(--space-lg);
+}
+
+.checkout-success h2 {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  margin-bottom: var(--space-md);
+}
+
+.checkout-success p {
+  color: var(--color-text-light);
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+@media (max-width: 600px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .checkout-title {
+    font-size: 2rem;
+  }
+
+  .section-header {
+    flex-direction: column;
+    gap: var(--space-xs);
+  }
+}
